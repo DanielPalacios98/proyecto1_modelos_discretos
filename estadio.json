@@ -1,0 +1,197 @@
+{
+  "nombre": "Estadios",
+  "tipo": "Estadio",
+  "bloqueado": false,
+  "hijos": [
+    {
+      "nombre": "Smart Stadium Norte",
+      "tipo": "Estadio",
+      "bloqueado": false,
+      "hijos": [
+        {
+          "nombre": "Zona Norte",
+          "tipo": "Zona",
+          "bloqueado": false,
+          "hijos": [
+            {
+              "nombre": "Seccion N1",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila N1-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "N1-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "N1-1-2", "tipo": "Asiento", "bloqueado": true, "hijos": [] },
+                    { "nombre": "N1-1-3", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                },
+                {
+                  "nombre": "Fila N1-2",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "N1-2-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "N1-2-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "N1-2-3", "tipo": "Asiento", "bloqueado": true, "hijos": [] }
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Seccion N2",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila N2-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "N2-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "N2-1-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Zona VIP",
+          "tipo": "Zona",
+          "bloqueado": false,
+          "hijos": [
+            {
+              "nombre": "Seccion V1",
+              "tipo": "Seccion",
+              "bloqueado": true,
+              "hijos": [
+                {
+                  "nombre": "Fila V1-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "V1-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "V1-1-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Smart Stadium Centro",
+      "tipo": "Estadio",
+      "bloqueado": false,
+      "hijos": [
+        {
+          "nombre": "Zona Este",
+          "tipo": "Zona",
+          "bloqueado": false,
+          "hijos": [
+            {
+              "nombre": "Seccion E1",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila E1-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "E1-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "E1-1-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "E1-1-3", "tipo": "Asiento", "bloqueado": true, "hijos": [] }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Zona Oeste",
+          "tipo": "Zona",
+          "bloqueado": false,
+          "hijos": [
+            {
+              "nombre": "Seccion O1",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila O1-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "O1-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "O1-1-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                },
+                {
+                  "nombre": "Fila O1-2",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "O1-2-1", "tipo": "Asiento", "bloqueado": true, "hijos": [] },
+                    { "nombre": "O1-2-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Smart Stadium Sur",
+      "tipo": "Estadio",
+      "bloqueado": false,
+      "hijos": [
+        {
+          "nombre": "Zona Sur",
+          "tipo": "Zona",
+          "bloqueado": false,
+          "hijos": [
+            {
+              "nombre": "Seccion S1",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila S1-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "S1-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "S1-1-2", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                }
+              ]
+            },
+            {
+              "nombre": "Seccion S2",
+              "tipo": "Seccion",
+              "bloqueado": false,
+              "hijos": [
+                {
+                  "nombre": "Fila S2-1",
+                  "tipo": "Fila",
+                  "bloqueado": false,
+                  "hijos": [
+                    { "nombre": "S2-1-1", "tipo": "Asiento", "bloqueado": false, "hijos": [] },
+                    { "nombre": "S2-1-2", "tipo": "Asiento", "bloqueado": true, "hijos": [] },
+                    { "nombre": "S2-1-3", "tipo": "Asiento", "bloqueado": false, "hijos": [] }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
